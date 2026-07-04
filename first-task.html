@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .task-one .box {
+        width: 150px;
+        height: 100px;
+        position: static;
+        top: 2px;
+      }
+      .task-one .box1 {
+        background-color: red;
+      }
+      .task-one .box2 {
+        background-color: green;
+      }
+      .task-one .box3 {
+        background-color: blue;
+      }
+      .task-two{
+         position: relative;
+         width:150px;
+         height:150px;
+         border: solid 2px;
+         background-color: red;
+         top: 30px;
+        left: 50px;
+        
+        
+      }
+    
+     .multi-box .multi{
+        position: relative;
+        background-color: green;
+        border: black solid 2px;
+        width:150px;
+        height:100px;
+        right: 100px;
+        top:40px;
+     }
+    .task-4{
+      position: relative;
+      width:400px;
+      height:300px;
+      top: 50px;
+      background-color: rgb(0, 232, 217);
+    }
+    .inside-4{
+      position:absolute;
+      width:50px;
+      height:50px;
+      background-color: blue;
+      left: 20px;
+      top: 20px;
+    }
+    .corner{
+      position: relative;
+      width:200px;
+      height:150px;
+      background-color: brown;
+      left:30px;
+      top: 60px;
+    }
+    .inside-corner-left-top{
+      position: absolute;
+      border:rgb(12, 222, 65) 2px solid;
+      width:30px;
+      height:30px;
+      left: 1px;
+      top: 1px ;
+    }
+
+    .inside-right-top{
+      position: absolute;
+      border:rgb(12, 222, 65) 2px solid;
+      width:30px;
+      height:30px;
+      right:1px;
+      top: 1px ;
+    }
+
+    .inside-right-bottom{
+      position: absolute;
+      border:rgb(12, 222, 65) 2px solid;
+      width:30px;
+      height:30px;
+      right:1px;
+      bottom: 1px ;
+    }
+    .inside-left-bottom{
+      position: absolute;
+      border:rgb(12, 222, 65) 2px solid;
+      width:30px;
+      height:30px;
+      left:1px;
+      bottom: 1px ;
+    }
+
+    .product-card{
+      top: 70px;
+      position: relative;
+      width:250px;
+      height:170px;
+      border-radius: 30px solid;
+      background-color:white;
+      
+
+    }
+
+
+    .badge-center{
+        position: absolute;
+        width: 30px;
+        height: 30px;
+        top:10px;
+        right:10px;
+        border-radius:50%;
+       background: crimson;
+       display: flex;      
+       align-items: center;
+       justify-content: center;
+       color: white;
+      font-size: 12px;
+      font-weight: bold;
+
+
+    }
+    
+    /* here the start profile-card-design */
+    .profile-card{
+      position: relative;
+      width:170px;
+      padding: 30px;
+      background-color: white;
+      top: 100px;
+      left: 20px;
+      border-radius: 30px;
+    }
+    .image-dot{
+      position:relative;
+      /* display: block; */
+      display: flex;
+      justify-content: center;
+      margin-bottom: 16px;
+    
+    }
+
+    .profile-image{
+       width: 90px;
+       height: 90px;
+       border-radius:50%;
+       object-fit:cover;
+       
+    }
+    
+
+    .dot{
+      position: absolute;
+      bottom: 3px;
+      left: 105px;
+      width: 14px;
+      height: 14px;
+      border-radius:50%;
+      border: 2px solid white;
+    }
+
+    .dot.online {
+  background-color: #22c55e; /* Vibrant Green */
+}
+.name{
+  margin: 0 0 4px 0;
+  font-size: 1.25rem;
+  color: #935094;
+}
+.title{
+   margin: 0px;
+  font-size:.9rem;
+  color: #6b7280;
+}
+.dev{
+  margin: 0;
+  color: #07338b;
+}
+
+.bell-card{
+  position: relative;
+  display: inline-block;
+  top:150px;
+  left: 40px;
+  width: 60px;
+  padding: 50px;
+  background-color: white;
+  border-radius: 30px;
+}
+.the-bell{
+  position: absolute;
+  left: 50px;
+ width: 80px;
+  height: 100px;
+  font-size: 30px;
+  display: flex;
+
+}
+.Notification-count{
+  position: absolute;
+  left: 70px;
+  top: 44px;
+  width: 24px;
+  height: 20px;
+  border-radius:50%;
+  background-color: red;
+  border: 2px white solid;
+  text-align: center;
+  justify-content: center;
+  font-size: 18px;
+
+}
+
+
+
+
+
+    </style>
+  </head>
+  <body style="background-color: black;">
+    <!-- the-1st-task-Create three div boxes (150x100px) -->
+    <div class="task-one">
+      <div class="box box1"></div>
+      <div class="box box2"></div>
+      <div class="box box3"></div>
+    </div>
+
+
+
+        <!-- the-task-2-Relative Position -->
+
+            <div class="task-two"></div>
+
+
+            <!--the-task-3-Relative Position with Multiple Boxes:  -->
+
+            <div class="multi-box">
+               <div class="multi mbox1"></div>
+               <div class="multi mbox2"></div>
+               <div class="multi mbox3"></div>
+            </div>
+
+            
+            <!-- the-task-4-Absolute Position  -->
+
+
+            <div class="task-4">
+
+                <div class="inside-4"> </div>
+            </div>
+            
+               
+
+            <!-- the-task-5- Four Corner Boxes -->
+             <div class="corner">
+
+               <div class="inside-corner-left-top"></div>
+               <div class="inside-right-top"></div>
+               <div class="inside-right-bottom"></div>
+               <div class="inside-left-bottom"></div>
+             </div>
+
+
+             <!-- the-task-6- Center Badge -->
+
+             <div class="product-card">
+               <span class="badge-center">New</span>
+               <img src="/asstes/img/61Ncf+Zrz1L._AC_SL1500_.jpg" width="100px" height="90px" alt="product-image">
+               <h3>Huawei laptop</h3>
+               <p style="color: rgb(0, 0, 0);">Rs.320000/-</p>
+             </div>
+
+
+             <!-- the-task-7-Profile Card:-->
+
+
+             <div class="profile-card">
+              <!-- the-below-card-div-inside the span  -->
+                <div class="image-dot">
+                <img src="/asstes/img/portrait-sad-boy-13007781 (1).webp"  class="profile-image" alt="profile-image">
+                <span class="dot online"></span>
+              </div>
+              <h3 class="name">TA.Asfak</h3>
+              <p class="title">Full-stack soft ware engineer</p>
+              <span class="dev">Developer is online</span>
+             </div>
+
+             <!-- i have a problem with this just pending this  -->
+
+
+
+
+             <!-- the next quation Notification Icon: -->
+              <!-- what are things have to come in bell section -->
+
+
+             <div class="bell-card">
+                <span class="the-bell">🔔</span>
+                <span class="Notification-count">5</span>
+             </div>
+
+             <!-- finally i finished it  -->
+
+
+
+  </body>
+</html>
